@@ -10,6 +10,18 @@ public class MainFrame extends JFrame {
     private JButton quitButton;
     private JButton resetButton;
     private JButton creditsButton;
+    private JPanel sequencePanel;
+    private JPanel controlPanel;
+    private JPanel sqElementsPanel;
+    private JButton showElementsButton;
+    private JButton saveToFileButton;
+    private JButton decomposeButton;
+    private JButton sumButton;
+    private JTextArea textArea1;
+    private JComboBox comboBox1;
+    private JButton selectButton;
+    private JTextField textField1;
+    private JButton changeButton;
 
     public MainFrame(){
         super();
