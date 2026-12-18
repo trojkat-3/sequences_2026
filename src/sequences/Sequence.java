@@ -25,6 +25,11 @@ abstract public class Sequence {
 
     abstract void initialize();
 
+    @Override
+    public String toString(){
+        return name;
+    }
+
     public String getName() {
         return name;
     }

@@ -1,7 +1,11 @@
 package gui;
 
+import sequences.*;
+
 import javax.swing.*;
-import java.awt.event.ActionListener;
+import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;;
 
 @SuppressWarnings("FieldCanBeLocal")
 public class MainFrame extends JFrame {
@@ -18,9 +22,9 @@ public class MainFrame extends JFrame {
     private JButton decomposeButton;
     private JButton sumButton;
     private JTextArea textArea1;
-    private JComboBox comboBox1;
+    private JComboBox<Sequence> sequenceComboBox;
     private JButton selectButton;
-    private JTextField textField1;
+    private JTextField maxTextField;
     private JButton changeButton;
 
     public MainFrame(){
@@ -29,11 +33,29 @@ public class MainFrame extends JFrame {
         this.setSize(800,600);
         this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         this.setTitle("Sequences");
-
+        initLook();
         quitButton.addActionListener(quitAction);
+        creditsButton.addActionListener(this::creditsAction);
+    }
+
+    private void initLook(){
+        maxTextField.setColumns(10);
+        sequenceComboBox.setModel(new DefaultComboBoxModel<>(
+                new Sequence[] {
+                        new Integers(),
+                        new Squares(),
+                        new Primes(),
+                        new Fibonacci()
+                }
+        ));
     }
 
     //-------  Actions -------//
+
+    private void creditsAction(ActionEvent e) {
+        JOptionPane.showMessageDialog(this, "Developed by MS");
+    }
+
     private final ActionListener quitAction= e-> {
       this.dispose();
     };

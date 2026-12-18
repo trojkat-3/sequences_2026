@@ -56,7 +56,7 @@
               <hspacer id="1ba72">
                 <constraints/>
               </hspacer>
-              <component id="70062" class="javax.swing.JComboBox" binding="comboBox1" default-binding="true">
+              <component id="70062" class="javax.swing.JComboBox" binding="sequenceComboBox">
                 <constraints/>
                 <properties/>
               </component>
@@ -81,7 +81,7 @@
                   <text value="Change upper limit"/>
                 </properties>
               </component>
-              <component id="3c7e4" class="javax.swing.JTextField" binding="textField1" default-binding="true">
+              <component id="3c7e4" class="javax.swing.JTextField" binding="maxTextField">
                 <constraints/>
                 <properties/>
               </component>
